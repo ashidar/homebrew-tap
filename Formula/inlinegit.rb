@@ -1,8 +1,8 @@
 class Inlinegit < Formula
   desc "Terminal UI for staging, reviewing and committing git changes"
   homepage "https://github.com/ashidar/inlinegit"
-  url "https://github.com/ashidar/inlinegit/releases/download/v0.1.1/inlinegit-v0.1.1-universal-apple-darwin.tar.gz"
-  sha256 "68ffc724c7938af9ce43a08c0187f0f5b0bf859640cad168feb04c9dd87b8911"
+  url "https://github.com/ashidar/inlinegit/releases/download/v0.2.0/inlinegit-v0.2.0-universal-apple-darwin.tar.gz"
+  sha256 "b538979a28631201cd5f84eb4910be7d8556b95a2458cc537195c4d7c7c3a7cb"
   license "MIT"
 
   depends_on "git"
