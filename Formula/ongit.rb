@@ -1,8 +1,8 @@
 class Ongit < Formula
   desc "Terminal UI for staging, reviewing and committing git changes"
   homepage "https://github.com/ashidar/ongit"
-  url "https://github.com/ashidar/ongit/releases/download/v0.3.0/ongit-v0.3.0-universal-apple-darwin.tar.gz"
-  sha256 "816cc56632496656ef63681ea9a5c1da3f0cd03a0b5b5d649cb6e2fb99925466"
+  url "https://github.com/ashidar/ongit/releases/download/v0.4.0/ongit-v0.4.0-universal-apple-darwin.tar.gz"
+  sha256 "73a7cb4cef4c5a4dbfa2ba9981bbdd01d5110acde50e6cb5ba8b9800493d3531"
   license "MIT"
 
   depends_on "git"
