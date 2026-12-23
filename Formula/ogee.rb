@@ -1,8 +1,8 @@
 class Ogee < Formula
   desc "Terminal workspace for browsing, editing and committing"
   homepage "https://github.com/ashidar/ogee"
-  url "https://github.com/ashidar/ogee/releases/download/v2.2.0/ogee-v2.2.0-universal-apple-darwin.tar.gz"
-  sha256 "837d359441f55c93eaf50fd371b7d7cdfff05773942f4b5c8cc1cc854ca7243f"
+  url "https://github.com/ashidar/ogee/releases/download/v2.3.0/ogee-v2.3.0-universal-apple-darwin.tar.gz"
+  sha256 "9b58cd375a2baa28e62786eef07388b17e4b7f3026619299a6505d973684828d"
   license "MIT"
 
   depends_on "git"
