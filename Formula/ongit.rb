@@ -5,7 +5,7 @@ class Ongit < Formula
   sha256 "50f10d62e27eba2c01a75dd263b0323f695d6cb92c3aab821148c76c4179c467"
   license "MIT"
 
-  disable! date: "2026-12-23", because: "the project is now called ogee"
+  disable! date: "2026-12-23", because: "has been renamed to ogee"
 
   depends_on "git"
   depends_on :macos
